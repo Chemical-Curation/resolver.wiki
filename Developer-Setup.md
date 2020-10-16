@@ -10,6 +10,7 @@ docker-compose build
 
 api db upgrade
 api init
+api run
 ```
 
 

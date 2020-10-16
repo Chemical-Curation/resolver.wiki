@@ -1,14 +1,16 @@
 Resolver developer setup
 
-This is a simple PostgreSQL instance separate from the chemcurator_django one.
-```bash
-docker run \
-    --volume=postgresql:/var/lib/postgres/data \
-    -e POSTGRES_USER=postgres \
-    -e POSTGRES_PASSWORD=postgres \
-    -e POSTGRES_DB=resolver \
-    --name=postgresql_resolver \
-    -p 5431:5432 \
-    --detach \
-    postgres:12.1
 ```
+conda create -n resolver python=3.8
+conda activate resolver
+pip install -r requirements.txt
+pip install -e .
+
+docker-compose build
+
+api db upgrade
+api init
+```
+
+
+

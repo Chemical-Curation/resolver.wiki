@@ -46,6 +46,9 @@ resolver run
 
 `resolver run` starts the application running in development mode.  The app is started on http://127.0.0.1:5000/ unless otherwise specified
 
+### Syncing with Chemcurator
+In the `chemcurator_django` directory, run `python manage.py sync` to load all the Chemcurator substances into the resolver. 
+
 ### Testing
 [pytest](https://docs.pytest.org/en/stable/) is the testing framework currently being used.  Tests can be run using pytest directly with the command `pytest` or using [tox](https://tox.readthedocs.io/en/latest/) with the command `tox`.  
 

@@ -1,1 +1,1 @@
-Welcome to the resolver wiki!
+Allt he wiki content has been moved to https://github.com/Chemical-Curation/chemcurator_django/wiki
